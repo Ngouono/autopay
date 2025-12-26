@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Rose</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <!-- Barre de navigation -->
+    <header>
+        <div class="logo">
+          <h1> <span class="pink">CAFE</span><span class="white">ROSE</span></h1>
+        </div>
+        
+
+       <nav>
+        <ul>
+            <li><a href="#">Domicile</a></li>
+            <li><a href="#">Notre Histoire</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Faire la Commande</a></li>
+            <li><a href="#">Contacts</a></li>
+        </ul>
+       </nav>
+
+       
+    </header>
+
+    <!-- Image de fond -->
+    <section class="background">
+        <img src="/dossier site/Images/a10.jpg" alt="Image du café">
+        
+    </section>
+
+    <!-- Contenu principal -->
+    <main>
+        <!-- Formulaire d'inscription -->
+        <section class="form-container">
+            <h1>Formulaire d'Inscription</h1>
+            <form>
+                <label for="Nom">Nom :</label>
+                <input type="text" id="Nom" name="Nom" placeholder="Name" required maxlength="24">
+
+                <label for="Prenom">Prénom :</label>
+                <input type="text" id="Prenom" name="Prenom" placeholder="First Name" required maxlength="10">
+
+                <label for="Adresse">Adresse :</label>
+                <input type="text" id="Adresse" name="Adresse" placeholder="Address" required maxlength="23">
+
+                <label for="Telephone">Téléphone :</label>
+                <input type="tel" id="Telephone" name="Telephone" placeholder="Phone" required maxlength="34">
+
+                <label for="Email">Email :</label>
+                <input type="email" id="Email" name="Email" placeholder="Mail" required maxlength="23">
+
+                <label for="pass">Mot de passe :</label>
+                <input type="password" id="pass" name="pass" placeholder="Password" required maxlength="22">
+
+                <label for="conf_pass">Confirmation du mot de passe :</label>
+                <input type="password" id="conf_pass" name="conf_pass" placeholder="Confirm Password" required maxlength="23">
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+
+        <!-- Vidéo -->
+        <section class="video-container">
+            <video controls autoplay muted>
+                <source src="formation.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture de vidéos.
+            </video>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <h3>Ce site a été conçu en mode test du cours de développement web - 2025.</h3>
+    </footer>
+
+</body>
+</html>
